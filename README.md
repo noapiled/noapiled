@@ -1,7 +1,8 @@
 <img1 src="https://i.postimg.cc/565dWfxP/mo39.gif"/><img width="26" height="21" alt="image" src="https://github.com/user-attachments/assets/4e8a6c31-82d4-4b1c-9c59-7568e56c3e89" /> <img1 src="https://i.postimg.cc/zXpWRkJ3/Hello-IMG1721006662459.gif"/><img width="70" height="18" alt="image" src="https://github.com/user-attachments/assets/cc3e44f5-5dad-46f5-a19c-09c727b93033" />
  <img1 src="https://i.postimg.cc/V5CP4j2P/mo38.gif"/><img width="26" height="21" alt="image" src="https://github.com/user-attachments/assets/2ff62b65-9a46-42fd-bbbd-c2403158c3b5" /> 
 
- <img1 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgelQKxciSg2mVYBRRhhIltShA87VVY3-wZJfRte__OQ&amp;s=10" alt="day 141: this meme but with kunikida"/><img width="250" height="280" alt="image" src="https://github.com/user-attachments/assets/1f95c64c-1a5b-421d-8408-d56441947dbd" />
+<img1 src="https://i.pinimg.com/736x/01/2e/3c/012e3cfbc7a894c1cbb6e26be137f8f1.jpg" alt="Story pin image"/><img width="235" height="213" alt="image" src="https://github.com/user-attachments/assets/26a6a534-fe7d-4e88-b465-249d5ac0a6e4" />
+
 
 
  
@@ -22,7 +23,7 @@
 
 
 ˚̣̣̣ྐ✚࣮̫̫͜𓏺ཀ༙̥݃ ︭ꫝꫀ <img1 src="https://i.postimg.cc/ZBzhpnjh/br54.gif"/><img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/f9b9e645-6f2d-40e7-b56e-2cc15058f1e4" />
-  ρꪊρ <img1 src="https://i.postimg.cc/JtRfL92K/br43.gif"/><img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/929728d4-0762-4352-bb53-763d0015f702" />
+  tꫝꫀy <img1 src="https://i.postimg.cc/JtRfL92K/br43.gif"/><img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/929728d4-0762-4352-bb53-763d0015f702" />
  ᦔꪮꪶꪶ༚<img1 src="https://i.postimg.cc/W3pjrK0y/6fjuhr.gif"/><img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/201b80bd-edfa-40a3-aa1c-7a420946e17d" />
 𖾝۫⳯ᧆ𓈒︭ຽׄ ᩧຼ  
 
