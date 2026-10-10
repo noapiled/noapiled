@@ -1,7 +1,8 @@
 <img1 src="https://i.postimg.cc/565dWfxP/mo39.gif"/><img width="26" height="21" alt="image" src="https://github.com/user-attachments/assets/4e8a6c31-82d4-4b1c-9c59-7568e56c3e89" /> <img1 src="https://i.postimg.cc/zXpWRkJ3/Hello-IMG1721006662459.gif"/><img width="70" height="18" alt="image" src="https://github.com/user-attachments/assets/cc3e44f5-5dad-46f5-a19c-09c727b93033" />
  <img1 src="https://i.postimg.cc/V5CP4j2P/mo38.gif"/><img width="26" height="21" alt="image" src="https://github.com/user-attachments/assets/2ff62b65-9a46-42fd-bbbd-c2403158c3b5" /> 
 
-<img1 src="https://i.pinimg.com/736x/01/2e/3c/012e3cfbc7a894c1cbb6e26be137f8f1.jpg" alt="Story pin image"/><img width="235" height="213" alt="image" src="https://github.com/user-attachments/assets/26a6a534-fe7d-4e88-b465-249d5ac0a6e4" />
+<img1 src="https://i.pinimg.com/736x/18/d3/29/18d3292e250005cd1bb2e5fe1cce6fe4.jpg" alt="Story pin image"/><img width="135" height="160" alt="image" src="https://github.com/user-attachments/assets/8c9ad6f2-05f4-425b-8219-de60e67aa1bf" />
+
 
 
 
